@@ -6,6 +6,8 @@ set -eu
 # If you want to know how to make these client.conf files, install a remote WireGuard VPS server, check : github CultOfBeetroot monVPNperso
 # sh /root/scripts/router_turns_2_VPN_4_household.sh
 # place your client.conf in /root/scripts/client.conf
+# you have to place your WireGuard client.conf file in a directory /root/script on the router (eg.r6220 NETGEAR)'s OPENwrt.
+# If you want to know how to make these client.conf files, install a remote WireGuard VPS server, check : github CultOfBeetroot monVPNperso
 CONF="/root/scripts/client.conf"
 WG_IF="wg0"
 WG_PEER="wgpeer"
