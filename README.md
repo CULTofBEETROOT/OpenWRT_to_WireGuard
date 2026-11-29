@@ -4,7 +4,7 @@ This is a household's wireguard VPN client on OPENwrt OS installed on eg. r6220 
 REQUISITs : 
 + own a OpwnWRT-able router, eg. R6220 NETGEAR 1200
 + have a PC, ssh-key set, 
-+ ehternet cableS
++ ethernet cableS
 + internet connection
 + WireGuard client.conf (see github CULTofBEETROOT monVPSperso)
 + remote WireGuard server (VPS / Self-Hosted) ultimately running for the full experience
