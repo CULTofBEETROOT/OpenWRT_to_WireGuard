@@ -11,18 +11,18 @@ REQUISITs :
 -----------------
 [this disappointing list of actions is transitory and will be detailed technically for simple processing shortly]
 -----------------
-> Create your ssh-key pair on your PC
-> Reset-button your rooter
-> Download the OpenWRT match : stock image, openwrt-image, update image
-> Install OpenWRT from their page about your Router
-> Log into OpenWRT, create your password, install your ssh-key (NETWORKS -> SSH)
-> ssh into the OpenWRT os from yoru PC, plug the router to the internet or for precautions alternatively install openwrt packages (see script code) from your PC.
++ Create your ssh-key pair on your PC
++ Reset-button your rooter
++ Download the OpenWRT match : stock image, openwrt-image, update image
++ Install OpenWRT from their page about your Router
++ Log into OpenWRT, create your password, install your ssh-key (NETWORKS -> SSH)
++ ssh into the OpenWRT os from yoru PC, plug the router to the internet or for precautions alternatively install openwrt packages (see script code) from your PC.
 ------------------
-> create a directory /root/scripts
-> copy the file from this repo into the subdirectory
-> copy your WireGuard client.conf into the subdirectory 
-> run the script : sh /root/scripts/router_turns_2_VPN_4_household.sh
++ create a directory /root/scripts
++ copy the file from this repo into the subdirectory
++ copy your WireGuard client.conf into the subdirectory 
++ run the script : sh /root/scripts/router_turns_2_VPN_4_household.sh
 ------------------
-> recommend : reboot the router and plug to internet.
-> create (a router) wifi SSID connection 
-> connect your wifi device to the router : !!!you should be now web ip-ed from the VPS WireGuard Server location!!!.
++ recommend : reboot the router and plug to internet.
++ create (a router) wifi SSID connection 
++ connect your wifi device to the router : !!!you should be now web ip-ed from the VPS WireGuard Server location!!!.
